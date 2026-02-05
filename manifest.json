@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "SEO Advisor",
+  "version": "1.0",
+  "description": "Ecommerce SEO analyzer - shows exactly what to fix on product pages to rank higher",
+
+  "permissions": ["activeTab", "storage", "sidePanel", "scripting"],
+
+  "host_permissions": ["https://*/*", "http://*/*"],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["https://*/*", "http://*/*"],
+      "js": ["content.js"],
+      "css": ["floating-button.css"],
+      "run_at": "document_idle"
+    }
+  ],
+
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+
+  "action": {
+    "default_title": "Analyze Product SEO"
+  },
+
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

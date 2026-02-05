@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEO Advisor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="header-actions">
+                    <button id="analyzeBtn" class="btn-primary">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="23 4 23 10 17 10"></polyline>
+                            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+                        </svg>
+                        Analyze
+                    </button>
+                    <button id="clearBtn" class="btn-clear" title="Clear results">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="3 6 5 6 21 6"></polyline>
+                            <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2">
+                            </path>
+                        </svg>
+                    </button>
+
+                </div>
+            </div>
+        </header>
+
+        <!-- Loading State -->
+        <div id="loading" class="loading-state hidden">
+            <div class="spinner"></div>
+            <p>Analyzing page...</p>
+        </div>
+
+        <!-- Results -->
+        <div id="results" class="results hidden">
+            <!-- Stats Grid -->
+            <div class="stats-grid">
+                <div class="stat-card stat-critical">
+                    <div class="stat-value" id="majorCount">0</div>
+                    <div class="stat-label">Critical</div>
+                </div>
+                <div class="stat-card stat-warning">
+                    <div class="stat-value" id="minorCount">0</div>
+                    <div class="stat-label">Improve</div>
+                </div>
+                <div class="stat-card stat-info">
+                    <div class="stat-value" id="patchCount">0</div>
+                    <div class="stat-label">Quick Fix</div>
+                </div>
+            </div>
+
+            <!-- Issues Container -->
+            <div id="issuesList" class="issues-container"></div>
+        </div>
+
+        <!-- Empty State -->
+        <div id="notShopify" class="empty-state hidden">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+            <h3>Ready to analyze</h3>
+            <p>Click Analyze to check this page's SEO</p>
+        </div>
+    </div>
+
+    <script src="sidepanel.js"></script>
+</body>
+
+</html>

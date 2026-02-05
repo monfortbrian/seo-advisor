@@ -73,6 +73,50 @@
             <h3>Ready to analyze</h3>
             <p>Click Analyze to check this page's SEO</p>
         </div>
+
+        <!-- Guide Modal -->
+        <div id="guideModal" class="modal-overlay hidden">
+            <div class="modal-container">
+                <div class="modal-header">
+                    <h2 id="guideTitle">How to Fix This Issue</h2>
+                    <button id="closeGuideBtn" class="modal-close">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="modal-progress">
+                    <div class="progress-bar">
+                        <div id="progressFill" class="progress-fill"></div>
+                    </div>
+                    <div id="progressText" class="progress-text">Step 1 of 3</div>
+                </div>
+
+                <div class="modal-body">
+                    <div id="guideContent" class="guide-content"></div>
+                </div>
+
+                <div class="modal-footer">
+                    <button id="guidePrevBtn" class="btn-secondary" disabled>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                        Previous
+                    </button>
+                    <button id="guideNextBtn" class="btn-primary">
+                        Next
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
     </div>
 
     <script src="sidepanel.js"></script>
